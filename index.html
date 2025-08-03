@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design 2</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="assets/Sample Logo.png" alt="">
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Services</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="carouselExampleSlidesOnly" class="carousel slide carousel-small" data-bs-ride="carousel">
+        <!-- above  -->
+        <div class="carousel-caption-custom">
+            <p>The largest community of photo enthusiasts</p>
+            <a href="#" class="btn btn-primary mt-2 " data-bs-toggle="modal" data-bs-target="#myModal">Join
+                Today</a>
+        </div>
+        <div class="carousel-inner">
+
+            <div class="carousel-item active position-relative">
+                <img src="assets/nature.jpg" class="d-block w-100" alt="...">
+
+            </div>
+            <div class="carousel-item position-relative">
+                <img src="assets/pinapple.jpg" class="d-block w-100" alt="...">
+
+            </div>
+            <div class="carousel-item position-relative">
+                <img src="assets/vitalii-pavlyshynets-kcRFW-Hje8Y-unsplash.jpg" class="d-block w-100" alt="...">
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="myModalLabel">Welcome!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <h2>
+                        Welcome Back
+                    </h2>
+                    <form>
+
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button class="btn btn-primary" data-bs-dismiss="modal">Login</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- icons  -->
+    <section class="features">
+        <div class="feature">
+            <img src="assets/Ellipse.png" alt="Feature 1">
+            <h3>Sed ut perspiciatis</h3>
+            <p>Nemo enim voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p>
+        </div>
+        <div class="feature">
+            <img src="assets/Ellipse(1).png" alt="Feature 2">
+            <h3>Lorem ipsum dolor</h3>
+            <p>Architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem.</p>
+        </div>
+        <div class="feature">
+            <img src="assets/Ellipse(1).png" alt="Feature 3">
+            <h3>Nemo enim ipsam</h3>
+            <p>Consequatur magni dolores eos qui ratione voluptatem sequi nesciunt.</p>
+        </div>
+
+    </section>
+    <section class="paragraph">
+        <div class="text">
+
+            <h2>You’re in good company</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolorem architecto eum labore at,
+                obcaecati illum est error dignissimos vero et ea explicabo, sunt, iure aperiam? Earum quas rerum eum.
+            </p>
+        </div>
+    </section>
+
+    <section class="laptop">
+        <div class="laptop1">
+            <img src="assets/Rectangle(1) (copy).png" alt="">
+            <div class="text">
+                <h3>Sed ut perspiciatis unde omnis</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores eos blanditiis, nam facere
+                    nobis
+                    tempore magnam recusandae. Incidunt necessitatibus corrupti facilis recusandae doloribus a
+                    ad
+                    nisi
+                    aut minima rem? Nam.</p>
+            </div>
+        </div>
+    </section>
+    <section class="image-block">
+        <button id="btn" class="btn" data-bs-toggle="modal" data-bs-target="#iframeModal">
+            <i class="fa-solid fa-play" style="color: #ffffff;"></i></button>
+        <p>The largest community of photo enthusiasts</p>
+    </section>
+
+    <!-- Iframe Modal -->
+    <div class="modal fade" id="iframeModal" tabindex="-1" aria-labelledby="iframeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <!--  iframe -->
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="iframeModalLabel">Video Player</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe id="myIframe" src="https://youtu.be/zSH15dIl7D0?si=kwfg00VukIZq9CAM"
+                            title="YouTube video" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- white section -->
+    <section class="sed">
+        <p>“Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore”</p>
+        <img src="assets/Ellipse (copy).png" alt="">
+        <small>Nemo enim ipsam</small>
+    </section>
+
+    <section class="Testimonial">
+        <h3>You’re in good company</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore</p>
+        <div class="images">
+            <img src="assets/Rectangle(1) (another copy).png" alt="">
+            <img src="assets/Rectangle(1) (another copy).png" alt="">
+            <img src="assets/Rectangle(1) (another copy).png" alt="">
+            <img src="assets/Rectangle(1) (another copy).png" alt="">
+        </div>
+    </section>
+
+    <!--  ...    -->
+    <section class="call"
+        style="background-color: #F5F5F5; display: flex; height: 45vh; padding:20px ; justify-content: space-between; align-items: center;">
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nesciunt fuga quisquam alias blanditiis molestiae
+            quaerat quo! Velit accusamus ad sequi ab et impedit,
+        </p>
+        <div class="call-btn">
+            <button class="btn btn-primary">join today </button>
+            <button class="btn btn-outline-primary">contact us</button>
+        </div>
+    </section>
+
+    <section class=" carousel slide" id="feedbackCarousel" data-bs-ride="carousel" data-bs-interval="4000">
+        <!-- inner -->
+        <div class="carousel-inner">
+            <!-- slide  1 -->
+            <div class="carousel-item active ">
+                <div class="feedback">
+                    <div class="review">
+                        <div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut
+                                labore</p>
+                            <img src="assets/Ellipse (copy).png" alt="">
+                            <small>Nemo enim ipsam</small>
+                        </div>
+                    </div>
+                    <img src="assets/3.png" alt="">
+                </div>
+            </div>
+            <!-- slide 2 -->
+            <div class="carousel-item ">
+                <div class="feedback">
+                    <div class="review">
+                        <div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut
+                                labore</p>
+                            <img src="assets/Ellipse (copy).png" alt="">
+                            <small>Nemo enim ipsam</small>
+                        </div>
+                    </div>
+                    <img src="assets/3.png" alt="">
+                </div>
+            </div>
+            <!-- slide 3 -->
+            <div class="carousel-item ">
+                <div class="feedback">
+                    <div class="review">
+                        <div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut
+                                labore</p>
+                            <img src="assets/Ellipse (copy).png" alt="">
+                            <small>Nemo enim ipsam</small>
+                        </div>
+                    </div>
+                    <img src="assets/3.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- before footer -->
+    <section class="  py-5 ">
+        <div class="container">
+
+            <div class="row align-items-center ">
+                <!-- Logo -->
+                <div class="col-md-3 text-md-end text-center mb-4 mb-md-0">
+                    <img src="assets/Sample Logo (copy).png" alt="Logo" class="img-fluid" style="max-height: 80px;">
+                </div>
+
+                <!-- Text Content -->
+                <div class="col-md-8">
+                    <div class="row fw-bold fs-9 gy-3">
+                        <div class="col-4">Mobile app<br>Features
+                            <br>Live share
+                            <br> Video record
+                        </div>
+                        <div class="col-4">Mobile app<br>Features
+                            <br>Live share
+                            <br> Video record
+                        </div>
+                        <div class="col-4">Mobile app<br>Features
+                            <br>Live share
+                            <br> Video record
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Buttons -->
+                <div class="col-md-1">
+                    <div class="d-grid gap-3">
+                        <button class="btn btn-primary">Register</button>
+                        <button class="btn btn-outline-primary">Join us</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        </div>
+    </section>
+    <hr>
+    <footer>
+        <div>
+            <img src="assets/4.png" alt="">
+            <img src="assets/4.png" alt="">
+            <img src="assets/4.png" alt="">
+            <img src="assets/4.png" alt="">
+
+        </div>
+        <p>© Photo, Inc. 2019. We love our users!</p>
+    </footer>
+
+    <script src="bootstrap.bundle.js"></script>
+</body>
+
+</html>
